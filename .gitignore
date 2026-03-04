@@ -1,0 +1,22 @@
+# Maven / Java
+**/target/
+*.class
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+nbproject/private/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.jar
+*.war
+*.ear
+
+# Launch4j logs
+launch4j.log
